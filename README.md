@@ -6,7 +6,7 @@ Este repositório reúne a estrutura do banco de dados que desenvolvi para o **F
 O sistema é uma plataforma web voltada ao apoio pedagógico na alfabetização e matemática inicial (crianças de 4 a 8 anos). Fui responsável por toda a parte de dados do projeto, desde o levantamento das regras de negócio e modelagem conceitual/lógica (MER e DER) até a criação do banco em MySQL e das consultas que alimentam os relatórios do sistema.
 
 ## Diagrama Entidade-Relacionamento (DER)
-![Diagrama DER](./DER_felix_educa.jpeg)
+![Diagrama DER](./DER_felix_educa.jpg)
 
 ## Estrutura e Decisões Técnicas
 * **Banco de Dados:** MySQL, projetado para integração direta com o back-end da aplicação web desenvolvido em PHP.
