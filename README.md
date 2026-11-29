@@ -18,3 +18,4 @@ O sistema é uma plataforma web voltada ao apoio pedagógico na alfabetização 
 * `01_create_tables.sql` - Script DDL completo com a criação do banco, tabelas, chaves primárias e relacionamentos.
 * `02_seed_dados_teste.sql` - Comandos `INSERT` com dados fictícios que criei para validar as consultas e testar o sistema.
 * `03_consultas_relatorios.sql` - Principais consultas SQL usadas para gerar os relatórios dos professores e o ranking dos alunos.
+* * `dicionario_dados_felix_educa.pdf` - Documentação completa das 9 tabelas, descrevendo atributos, tipos de dados, restrições (`PK`, `FK`, `NOT NULL`) e regras de negócio.
